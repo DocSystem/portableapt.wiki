@@ -2,5 +2,6 @@
 
 ## Principaux liens
 
-* [Sources](Sources)
+* [Installation](Installation)
+* [Modification des sources](Sources)
 
