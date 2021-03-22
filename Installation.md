@@ -7,7 +7,7 @@ wget -qO - https://github.com/DocSystem/portableapt/raw/main/setup | bash -
 
 ![install_1](img/install_1.png)
 
-Appuyez sur <Oui> pour lancer l'installation :
+Appuyez sur \<Oui\> pour lancer l'installation :
 
 ![install_2](img/install_2.png)
 
